@@ -1,16 +1,16 @@
-## Hi there 👋
+# Bryan Nguyen — Mechanical Engineering @ CSULB
 
-<!--
-**bnguyen-eng/bnguyen-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GNC-focused engineer building toward flight systems and autonomous vehicles.
+Graduating December 2026 | Based in Southern California | U.S Citizen
 
-Here are some ideas to get you started:
+## Active Projects
+- **AHRS/EKF on STM32** — Sensor fusion with MPU-6050, complementary filter → EKF
+- **Reaction Wheel ADCS** — 3D-printed attitude control system, analogous to CubeSat ADCS
+- VTOL drone capstone (Pixhawk/ArduPilot, 12S power architecture).
+- ROV (RS-485 comms, electronics architecture).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+STM32 (register-level C) · MATLAB/Simulink · SolidWorks · GD&T · I2C/SPI/UART
+
+## Background
+Interning at RaceTec Pistons (machining, GD&T).
